@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ecdfe2"/>
+      <stop offset="1" stop-color="#dcc3ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  
+  <g transform="translate(300,60)">
+    <path d="M -55,-10 Q -66,-30 -40,-42 L 0,-50 L 40,-42 Q 66,-30 55,-10
+             L 70,120 Q 72,150 50,160 L -50,160 Q -72,150 -70,120 Z" fill="#7A1B35"/>
+    <path d="M 50,160 Q 110,170 120,260 Q 124,330 70,360 L 40,340 Q 85,300 80,250
+             Q 76,190 20,178 Z" fill="#64162b"/>
+    <path d="M -50,160 L -62,340 L -30,350 L -20,178 Z" fill="#6b172e"/>
+    <path d="M 10,170 L 10,330" stroke="#460f1e" stroke-width="3" fill="none" opacity="0.45"/>
+    <path d="M 36,185 L 60,320" stroke="#460f1e" stroke-width="3" fill="none" opacity="0.45"/>
+  </g>
+  <rect x="18" y="18" width="564" height="764" fill="none" stroke="#C99B5B" stroke-width="2" stroke-dasharray="7 7" opacity="0.55" rx="2"/>
+  <text x="300.0" y="758" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#2B2420" opacity="0.82">Saree — Wine</text>
+</svg>

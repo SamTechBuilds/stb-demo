@@ -132,7 +132,15 @@ function DemoCard({ demo }: { demo: DemoEntry }) {
 
         {/* action */}
         <div className="mt-4 pt-3" style={{ borderTop: `1px solid ${STB.border}` }}>
-          {hasRoute ? (
+          {hasRoute && demo.external ? (
+            <a
+              href={demo.route}
+              className="inline-flex items-center gap-2 text-sm font-semibold transition-colors"
+              style={{ color: STB.purple }}
+            >
+              Explore Demo <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+            </a>
+          ) : hasRoute ? (
             <Link
               to={demo.route}
               className="inline-flex items-center gap-2 text-sm font-semibold transition-colors"

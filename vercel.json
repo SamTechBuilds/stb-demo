@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/boutique-hub/admin/(.*)", "destination": "/boutique-hub/admin/index.html" },
+    { "source": "/boutique-hub/(.*)", "destination": "/boutique-hub/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0e0df"/>
+      <stop offset="1" stop-color="#c6c5c5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  
+  <g transform="translate(300,90)">
+    <path d="M -46,-20 Q -52,-40 -20,-44 L 20,-44 Q 52,-40 46,-20 L 50,40 L 14,40 L 4,-6 L -4,-6 L -14,40 L -50,40 Z" fill="#262220"/>
+    <path d="M -50,40 L -40,400 Q -40,418 -24,418 L -14,418 Q -2,418 -2,400 L -4,42 Z" fill="#262220"/>
+    <path d="M 50,40 L 40,400 Q 40,418 24,418 L 14,418 Q 2,418 2,400 L 4,42 Z" fill="#221f1d"/>
+    <path d="M -30,120 L -26,380" stroke="#1a1716" stroke-width="2" opacity="0.4"/>
+    <path d="M 30,120 L 26,380" stroke="#1a1716" stroke-width="2" opacity="0.4"/>
+  </g>
+  <rect x="18" y="18" width="564" height="764" fill="none" stroke="#C99B5B" stroke-width="2" stroke-dasharray="7 7" opacity="0.55" rx="2"/>
+  <text x="300.0" y="758" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#2B2420" opacity="0.82">Leggings — Black</text>
+</svg>

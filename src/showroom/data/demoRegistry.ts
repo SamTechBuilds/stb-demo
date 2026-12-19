@@ -35,6 +35,10 @@ export interface DemoEntry {
   tags: string[];
   direction: DesignDirection;
   supportingDirection?: DesignDirection;
+  /** True for a demo that is its own standalone static site (not mounted
+   * into this app's router) — rendered as a plain full-page link instead
+   * of an in-app route. */
+  external?: boolean;
 }
 
 export const INDUSTRY_GROUPS = [
@@ -137,6 +141,22 @@ export const DEMOS: DemoEntry[] = [
     tags: ['E-commerce', 'Loyalty Programme', 'Promotions', 'Analytics'],
     direction: 'Commerce-first',
     supportingDirection: 'Bento / Modular',
+  },
+  {
+    id: 'boutique-hub',
+    name: 'BoutiqueHub',
+    route: '/boutique-hub/',
+    industry: 'Fashion & Apparel',
+    group: 'Retail & Commerce',
+    description: 'Indian ethnic & western women\u2019s fashion storefront \u2014 kurtis, sarees and more, with cart, 3-step checkout (COD / UPI scan-and-pay), order history with invoices, wishlist, and a full admin dashboard with live orders, inventory and customer management.',
+    status: 'ready',
+    statusLabel: 'Ready for Preview',
+    accentColor: '#9B2242',
+    iconBg: 'linear-gradient(135deg, #2B2420 0%, #9B2242 100%)',
+    tags: ['E-commerce', 'Order Management', 'Admin Dashboard', 'Invoicing'],
+    direction: 'Editorial / Luxury',
+    supportingDirection: 'Commerce-first',
+    external: true,
   },
 
   // ── Healthcare ──

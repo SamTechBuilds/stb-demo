@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf4f9"/>
+      <stop offset="1" stop-color="#d9ebf5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  
+  <g transform="translate(300,160)">
+    <path d="M -34,-26 Q -40,-46 -18,-54 L 0,-60 L 18,-54 Q 40,-46 34,-26
+             L 46,30 Q 70,60 56,70 L 40,54 L 38,140 Q 40,160 10,164 L -10,164 Q -40,160 -38,140
+             L -40,54 L -56,70 Q -70,60 -46,30 Z" fill="#6FB3D9"/>
+    <circle cx="0" cy="92" r="9" fill="#426b82"/>
+    <path d="M -9,92 Q 0,100 9,92" stroke="#37596c" stroke-width="2" fill="none"/>
+  </g>
+  <rect x="18" y="18" width="564" height="764" fill="none" stroke="#C99B5B" stroke-width="2" stroke-dasharray="7 7" opacity="0.55" rx="2"/>
+  <text x="300.0" y="758" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#2B2420" opacity="0.82">Kids Wear — Sky Blue</text>
+</svg>

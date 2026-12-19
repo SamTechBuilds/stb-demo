@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f1e8"/>
+      <stop offset="1" stop-color="#f0e5d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  
+  <g transform="translate(300,230) scale(1.7)">
+    <path d="M -90,-40 Q -20,-60 30,-30 Q 90,0 70,60 Q 40,30 0,46 Q 60,80 50,140
+             Q 10,110 -30,124 Q 20,150 10,210 Q -30,180 -60,190 Q -40,120 -70,100
+             Q -30,90 -40,40 Q -80,30 -90,-40 Z" fill="#C99B5B"/>
+    <path d="M -60,-20 Q 0,-10 40,20" stroke="#8c6c3f" stroke-width="2.5" fill="none" opacity="0.5"/>
+    <path d="M -50,50 Q 0,60 30,100" stroke="#8c6c3f" stroke-width="2.5" fill="none" opacity="0.5"/>
+    <path d="M -40,140 Q 0,150 10,190" stroke="#8c6c3f" stroke-width="2.5" fill="none" opacity="0.5"/>
+    <circle cx="-85" cy="-32" r="4" fill="#C99B5B"/><circle cx="60" cy="56" r="4" fill="#C99B5B"/>
+    <circle cx="44" cy="134" r="4" fill="#C99B5B"/><circle cx="-56" cy="186" r="4" fill="#C99B5B"/>
+  </g>
+  <rect x="18" y="18" width="564" height="764" fill="none" stroke="#C99B5B" stroke-width="2" stroke-dasharray="7 7" opacity="0.55" rx="2"/>
+  <text x="300.0" y="758" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#2B2420" opacity="0.82">Dupatta — Gold</text>
+</svg>
