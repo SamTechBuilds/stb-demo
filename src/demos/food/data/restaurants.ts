@@ -4,11 +4,14 @@ function img(hue: number, n: number, label: string, w = 640, h = 480) {
   return `https://placehold.co/${w}x${h}/hsl(${hue},70%,45%)/ffffff?text=${encodeURIComponent(label)}+${n}`;
 }
 
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const photo = (name: string) => `${BASE}/photos/${name}`;
+
 export const CUISINES = ['North Indian', 'Italian', 'Chinese', 'Burgers & Grill', 'South Indian', 'Desserts'];
 
 export const RESTAURANTS: Restaurant[] = [
   { id: 'r-01', slug: 'spice-route-kitchen', name: 'Spice Route Kitchen', cuisine: 'North Indian', rating: 4.5, deliveryTime: '30-35 min', minOrder: 199, image: img(18, 1, 'Spice+Route'), featured: true },
-  { id: 'r-02', slug: 'bella-napoli-pizzeria', name: 'Bella Napoli Pizzeria', cuisine: 'Italian', rating: 4.7, deliveryTime: '25-30 min', minOrder: 249, image: img(5, 2, 'Bella+Napoli'), featured: true },
+  { id: 'r-02', slug: 'bella-napoli-pizzeria', name: 'Bella Napoli Pizzeria', cuisine: 'Italian', rating: 4.7, deliveryTime: '25-30 min', minOrder: 249, image: photo('fine-dining-plate.jpg'), featured: true },
   { id: 'r-03', slug: 'golden-dragon-express', name: 'Golden Dragon Express', cuisine: 'Chinese', rating: 4.3, deliveryTime: '35-40 min', minOrder: 179, image: img(0, 3, 'Golden+Dragon'), featured: true },
   { id: 'r-04', slug: 'the-burger-yard', name: 'The Burger Yard', cuisine: 'Burgers & Grill', rating: 4.6, deliveryTime: '20-25 min', minOrder: 149, image: img(28, 4, 'Burger+Yard'), featured: true },
   { id: 'r-05', slug: 'dosa-corner', name: 'Dosa Corner', cuisine: 'South Indian', rating: 4.4, deliveryTime: '25-30 min', minOrder: 129, image: img(42, 5, 'Dosa+Corner'), featured: false },

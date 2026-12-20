@@ -4,6 +4,9 @@ function img(hue: number, n: number, label: string, w = 900, h = 600) {
   return `https://placehold.co/${w}x${h}/hsl(${hue},45%,22%)/e8dcc3?text=${encodeURIComponent(label)}+${n}`;
 }
 
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const photo = (name: string) => `${BASE}/photos/${name}`;
+
 export const CONTINENTS = ['Africa', 'South America', 'Asia', 'Europe', 'Oceania'];
 
 export const TRIPS: Trip[] = [
@@ -28,7 +31,7 @@ export const TRIPS: Trip[] = [
     durationDays: 12, pricePerPerson: 3600, difficulty: 'Challenging',
     tagline: 'Granite spires, glaciers, and the wildest trails on earth.',
     description: 'A full traverse of the Torres del Paine and El Chaltén trekking circuits, crossing between Chile and Argentina through some of the most dramatic landscape in the Southern Hemisphere.',
-    heroImage: img(205, 6, 'Patagonia'), gallery: [img(205, 7, 'Torres'), img(205, 8, 'Glacier'), img(205, 9, 'Trail'), img(205, 10, 'Refugio')],
+    heroImage: photo('dolomites-peaks.jpg'), gallery: [photo('mountain-sunset.jpg'), img(205, 8, 'Glacier'), img(205, 9, 'Trail'), img(205, 10, 'Refugio')],
     highlights: ['Torres del Paine W-trek', 'Perito Moreno glacier trek', 'Fitz Roy base camp', 'Border crossing by boat'],
     itinerary: [
       { day: 1, title: 'Arrive Puerto Natales', description: 'Gear check and briefing ahead of the trek.' },

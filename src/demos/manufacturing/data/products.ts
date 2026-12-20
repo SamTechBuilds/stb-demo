@@ -7,6 +7,9 @@ function daysAgo(d: number): string {
 const ph = (w: number, h: number, bg: string, text: string, label: string) =>
   `https://placehold.co/${w}x${h}/${bg}/${text}?text=${encodeURIComponent(label)}`;
 
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const photo = (name: string) => `${BASE}/photos/${name}`;
+
 export const CATEGORIES: MfgCategory[] = [
   { id: 'cat-cnc', name: 'CNC Machinery', slug: 'cnc-machinery', icon: '⚙️', description: 'Precision CNC milling and turning centres' },
   { id: 'cat-motors', name: 'Industrial Motors', slug: 'industrial-motors', icon: '🔌', description: 'AC/DC motors and variable-frequency drives' },
@@ -23,7 +26,7 @@ export const PRODUCTS: MfgProduct[] = [
     category: 'CNC Machinery',
     description: 'High-precision 3-axis vertical machining centre with 850mm x 500mm table, BT40 spindle and 24-tool ATC. Designed for mould, die and general precision machining.',
     price: 3250000,
-    images: [ph(600, 400, '2d3748', 'e2e8f0', 'VMC+850')],
+    images: [photo('cnc-router.jpg')],
     specifications: { 'Table Size': '850 × 500 mm', 'Spindle Speed': '8,000 rpm', 'Spindle Taper': 'BT40', 'ATC Capacity': '24 tools', 'X/Y/Z Travel': '850 / 500 / 500 mm', 'Positioning Accuracy': '±0.005 mm', 'Control': 'Fanuc 0i-MF Plus', 'Power': '11 kW' },
     variants: ['Standard (8k rpm)', 'High-Speed (12k rpm)', 'With 4th Axis'],
     applications: ['Mould & die', 'Aerospace parts', 'Automotive components'],
@@ -183,7 +186,7 @@ export const PRODUCTS: MfgProduct[] = [
     category: 'Fabrication Equipment',
     description: '160-ton CNC hydraulic press brake with 3100mm bending length for precision sheet metal bending.',
     price: 2200000,
-    images: [ph(600, 400, '475569', 'e2e8f0', 'PRB+160T')],
+    images: [photo('metal-fabrication.jpg')],
     specifications: { 'Force': '160 Ton', 'Bending Length': '3100 mm', 'Stroke': '200 mm', 'Accuracy': '±0.01 mm', 'Back Gauge': 'CNC 4-axis', 'Control': 'Delem DA-66T' },
     variants: ['100T', '160T', '250T'],
     applications: ['Enclosure bending', 'Bracket forming', 'Panel bending'],

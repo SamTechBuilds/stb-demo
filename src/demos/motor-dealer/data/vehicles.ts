@@ -4,6 +4,9 @@ function img(hue: string, n: number, label: string): string {
   return `https://placehold.co/900x600/hsl(${encodeURIComponent(hue)})/white?text=${encodeURIComponent(label)}+${n}`;
 }
 
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const photo = (name: string) => `${BASE}/photos/${name}`;
+
 const now = new Date();
 function daysAgo(d: number): string {
   return new Date(now.getTime() - d * 86400000).toISOString();
@@ -14,7 +17,7 @@ export const VEHICLES: Vehicle[] = [
   {
     id: 'v-001', slug: 'ridgeback-r9-cruiser', name: 'Ridgeback R9 Cruiser', brand: 'Ridgeback',
     kind: 'motorcycle', category: 'Cruiser', condition: 'new', year: 2026, price: 1249000,
-    color: 'Obsidian Black', images: [img('0,0%,12%', 1, 'Ridgeback+R9'), img('0,0%,16%', 2, 'Ridgeback+R9')],
+    color: 'Obsidian Black', images: [photo('bobber-wheel.jpg'), img('0,0%,16%', 2, 'Ridgeback+R9')],
     description: 'A long, low cruiser built around a torque-rich 998cc V-twin — effortless highway miles with a planted stance and deep, unhurried exhaust note.',
     specifications: { Engine: '998cc V-Twin, liquid-cooled', Power: '82 bhp @ 6,250 rpm', Torque: '98 Nm @ 4,000 rpm', Transmission: '6-speed', 'Fuel Capacity': '18.5 L', 'Kerb Weight': '268 kg', Brakes: 'Dual disc, ABS' },
     features: ['Keyless ignition', 'Cruise control', 'Ride-by-wire throttle', 'LED lighting', 'Heated grips (optional)'],
@@ -23,7 +26,7 @@ export const VEHICLES: Vehicle[] = [
   {
     id: 'v-002', slug: 'velora-gt-sport', name: 'Velora GT Sport', brand: 'Velora',
     kind: 'motorcycle', category: 'Sport', condition: 'new', year: 2026, price: 1685000,
-    color: 'Racing Red', images: [img('0,70%,32%', 1, 'Velora+GT'), img('0,70%,26%', 2, 'Velora+GT')],
+    color: 'Racing Red', images: [photo('motorcycle-showroom.jpg'), photo('night-ride.jpg')],
     description: 'Track-bred supersport with a 599cc inline-four and a full suite of electronic rider aids, built for those who want the circuit on the street.',
     specifications: { Engine: '599cc Inline-4', Power: '124 bhp @ 13,000 rpm', Torque: '66 Nm @ 10,500 rpm', Transmission: '6-speed, quickshifter', 'Fuel Capacity': '16 L', 'Kerb Weight': '196 kg', Brakes: 'Radial 4-piston, cornering ABS' },
     features: ['Quickshifter', 'Traction control', 'Riding modes', 'TFT dash', 'Slipper clutch'],

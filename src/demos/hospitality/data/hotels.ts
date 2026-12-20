@@ -8,18 +8,21 @@ function room(hue: number, n: number, label: string) {
   return img(hue, n, label, 700, 500);
 }
 
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const photo = (name: string) => `${BASE}/photos/${name}`;
+
 export const HOTELS: Hotel[] = [
   {
     id: 'h-01', slug: 'the-aldermoor', name: 'The Aldermoor', location: 'Lake Como', country: 'Italy',
     tagline: 'A lakeside estate reborn as a quiet luxury retreat.',
     description: 'Set among cypress gardens on the shore of Lake Como, The Aldermoor pairs a restored 18th-century villa with discreet modern service — private boat transfers, a lakefront spa, and candlelit dining on the terrace.',
-    rating: 4.9, heroImage: img(205, 1, 'The+Aldermoor'),
-    gallery: [img(205, 2, 'Lakeview+Suite'), img(205, 3, 'Garden+Terrace'), img(205, 4, 'Spa'), img(205, 5, 'Dining+Room')],
+    rating: 4.9, heroImage: photo('hotel-room.jpg'),
+    gallery: [img(205, 2, 'Lakeview+Suite'), img(205, 3, 'Garden+Terrace'), photo('hotel-lobby.jpg'), img(205, 5, 'Dining+Room')],
     amenities: ['Private lake access', 'Full-service spa', 'Michelin-recognized dining', 'Infinity pool', 'Boat transfers'],
     featured: true,
     rooms: [
       { id: 'rm-0101', name: 'Garden View Room', description: 'A serene room overlooking the cypress gardens.', pricePerNight: 420, maxGuests: 2, size: '32 m²', amenities: ['King bed', 'Garden view', 'Marble bath'], image: room(205, 11, 'Garden+Room') },
-      { id: 'rm-0102', name: 'Lakeview Suite', description: 'A corner suite with uninterrupted views across Lake Como.', pricePerNight: 780, maxGuests: 3, size: '58 m²', amenities: ['Lake view', 'Private balcony', 'Soaking tub'], image: room(205, 12, 'Lakeview+Suite') },
+      { id: 'rm-0102', name: 'Lakeview Suite', description: 'A corner suite with uninterrupted views across Lake Como.', pricePerNight: 780, maxGuests: 3, size: '58 m²', amenities: ['Lake view', 'Private balcony', 'Soaking tub'], image: photo('hotel-room.jpg') },
       { id: 'rm-0103', name: 'Villa Residence', description: 'A two-bedroom residence with its own terrace and plunge pool.', pricePerNight: 1450, maxGuests: 5, size: '140 m²', amenities: ['Private plunge pool', 'Two bedrooms', 'Butler service'], image: room(205, 13, 'Villa+Residence') },
     ],
   },

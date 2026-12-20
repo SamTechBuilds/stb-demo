@@ -14,6 +14,9 @@ function img(cat: string, n: number): string {
   return `https://placehold.co/600x600/hsl(${encodeURIComponent(hsl)})/white?text=Part+${n}`;
 }
 
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const photo = (name: string) => `${BASE}/photos/${name}`;
+
 const now = new Date();
 function daysAgo(d: number): string {
   return new Date(now.getTime() - d * 86400000).toISOString();
@@ -63,7 +66,7 @@ export const PRODUCTS: Product[] = [
     id: 'p-005', name: 'Front Disc Brake Pad Set', slug: 'front-disc-brake-pad-set',
     partNumber: 'AP-BRK-2001', brand: 'StopForce', category: 'Braking Systems', subcategory: 'Brake Pads',
     description: 'Semi-metallic front disc brake pads with chamfered edges for quiet operation. Excellent stopping power in both wet and dry conditions.',
-    price: 850, mrp: 1100, stock: 80, images: [img('braking', 1), img('braking', 2)],
+    price: 850, mrp: 1100, stock: 80, images: [photo('brake-disc.jpg'), img('braking', 2)],
     compatibility: ['Maruti Swift', 'Maruti Baleno', 'Hyundai i20'],
     specifications: { Material: 'Semi-metallic', Position: 'Front', 'Wear indicator': 'Yes', Thickness: '12mm' },
     featured: true, bestSeller: true, createdAt: daysAgo(120),
