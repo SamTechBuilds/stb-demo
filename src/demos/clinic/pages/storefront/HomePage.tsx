@@ -20,7 +20,7 @@ export function HomePage() {
           </div>
         </div>
         <div className="aspect-[4/3] rounded-3xl overflow-hidden" style={{ backgroundColor: CF.tealLight }}>
-          <img src="https://placehold.co/640x480/e4f1ee/1d6f64?text=ClinicFlow" alt="Clinic" className="w-full h-full object-cover" />
+          <img src="https://images.unsplash.com/photo-1645066928295-2506defde470?auto=format&fit=crop&w=640&q=80" alt="Modern clinic consultation room" className="w-full h-full object-cover" />
         </div>
       </section>
 

@@ -171,7 +171,7 @@ function ProductForm({
       mrp: Number(mrp) || Number(price),
       stock: Number(stock),
       description,
-      images: product?.images ?? ['https://placehold.co/600x600/1E3A5F/white?text=New+Part'],
+      images: product?.images ?? ['https://images.unsplash.com/photo-1523559094051-53bac879eb80?auto=format&fit=crop&w=600&q=80'],
       compatibility: product?.compatibility ?? [],
       specifications: product?.specifications ?? {},
       featured: product?.featured ?? false,

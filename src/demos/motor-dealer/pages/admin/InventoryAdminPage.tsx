@@ -140,7 +140,7 @@ function VehicleForm({
       slug: name.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, ''),
       year: Number(year),
       price: Number(price),
-      images: vehicle?.images ?? ['https://placehold.co/900x600/17171c/white?text=New+Vehicle'],
+      images: vehicle?.images ?? ['https://images.unsplash.com/photo-1780282828306-93fe1d66a099?auto=format&fit=crop&w=900&q=80'],
       specifications: vehicle?.specifications ?? {},
       features: vehicle?.features ?? [],
       status: vehicle?.status ?? 'available',

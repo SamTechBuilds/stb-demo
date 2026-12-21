@@ -19,7 +19,7 @@ export function HomePage() {
       <section className="relative overflow-hidden min-h-[640px] flex items-end" style={{ backgroundColor: '#0a0a0d' }}>
         <div className="absolute inset-0">
           <img
-            src={featured[0]?.images[0] ?? 'https://placehold.co/1600x900/0a0a0d/white?text=MotorDealer'}
+            src={featured[0]?.images[0] ?? 'https://images.unsplash.com/photo-1773940792913-94baf5fa0130?auto=format&fit=crop&w=1600&q=80'}
             alt=""
             className="w-full h-full object-cover opacity-50"
           />

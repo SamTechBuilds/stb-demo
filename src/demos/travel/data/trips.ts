@@ -1,8 +1,6 @@
 import type { Trip } from '@/demos/travel/types';
 
-function img(hue: number, n: number, label: string, w = 900, h = 600) {
-  return `https://placehold.co/${w}x${h}/hsl(${hue},45%,22%)/e8dcc3?text=${encodeURIComponent(label)}+${n}`;
-}
+const u = (id: string, w = 900) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 const photo = (name: string) => `${BASE}/photos/${name}`;
@@ -15,7 +13,7 @@ export const TRIPS: Trip[] = [
     durationDays: 9, pricePerPerson: 4200, difficulty: 'Easy',
     tagline: 'Follow the great migration across the endless plains.',
     description: 'Track over a million wildebeest and zebra across the Serengeti\'s open grasslands, staying in tented camps run by local guides who have worked this land for generations.',
-    heroImage: img(28, 1, 'Serengeti'), gallery: [img(28, 2, 'Migration'), img(28, 3, 'Camp'), img(28, 4, 'Big+Five'), img(28, 5, 'Sunset+Drive')],
+    heroImage: u('1683009427590-dd987135e66c'), gallery: [u('1796137046341-f7d84a63a165'), u('1759061002299-6aa0140f1d7c'), u('1778701984830-4d52e2b43a04'), u('1772289935247-2de4bcacd7b4')],
     highlights: ['Great migration river crossings', 'Ngorongoro Crater game drive', 'Maasai village visit', 'Hot air balloon safari (optional)'],
     itinerary: [
       { day: 1, title: 'Arrive Arusha', description: 'Arrive and transfer to a lodge at the foot of Mount Meru for an acclimatization night.' },
@@ -31,7 +29,7 @@ export const TRIPS: Trip[] = [
     durationDays: 12, pricePerPerson: 3600, difficulty: 'Challenging',
     tagline: 'Granite spires, glaciers, and the wildest trails on earth.',
     description: 'A full traverse of the Torres del Paine and El Chaltén trekking circuits, crossing between Chile and Argentina through some of the most dramatic landscape in the Southern Hemisphere.',
-    heroImage: photo('dolomites-peaks.jpg'), gallery: [photo('mountain-sunset.jpg'), img(205, 8, 'Glacier'), img(205, 9, 'Trail'), img(205, 10, 'Refugio')],
+    heroImage: photo('dolomites-peaks.jpg'), gallery: [photo('mountain-sunset.jpg'), u('1679151009294-f89d3f7b849c'), u('1789888691481-46c86916993f'), u('1778110858872-a9e1ee9b4e54')],
     highlights: ['Torres del Paine W-trek', 'Perito Moreno glacier trek', 'Fitz Roy base camp', 'Border crossing by boat'],
     itinerary: [
       { day: 1, title: 'Arrive Puerto Natales', description: 'Gear check and briefing ahead of the trek.' },
@@ -47,7 +45,7 @@ export const TRIPS: Trip[] = [
     durationDays: 10, pricePerPerson: 3900, difficulty: 'Moderate',
     tagline: 'A slow walk through the last Buddhist kingdom.',
     description: 'Trek between centuries-old monasteries clinging to cliffsides in the Paro and Haa valleys, guided by local monks and mountain guides along trails few outside visitors ever walk.',
-    heroImage: img(150, 11, 'Bhutan'), gallery: [img(150, 12, 'Monastery'), img(150, 13, 'Prayer+Flags'), img(150, 14, 'Valley'), img(150, 15, 'Tigers+Nest')],
+    heroImage: u('1630324111397-0463bbd27145'), gallery: [u('1778314085947-3ea7f3ca896e'), u('1785754117676-6dea4757a2e5'), u('1771148885277-689937e0c30f'), u('1679151009294-f89d3f7b849c')],
     highlights: ['Tiger\'s Nest Monastery hike', 'Haa Valley homestay', 'Traditional archery demonstration', 'Punakha Dzong visit'],
     itinerary: [
       { day: 1, title: 'Arrive Paro', description: 'Land in Paro and transfer to Thimphu, the capital.' },
@@ -63,7 +61,7 @@ export const TRIPS: Trip[] = [
     durationDays: 8, pricePerPerson: 2800, difficulty: 'Easy',
     tagline: 'Island-hop the Adriatic by private sailboat.',
     description: 'Sail between the limestone islands of the Dalmatian coast, anchoring in hidden coves and walled medieval towns, with a skipper and local guide aboard throughout.',
-    heroImage: img(195, 16, 'Dalmatian+Coast'), gallery: [img(195, 17, 'Hvar'), img(195, 18, 'Sailboat'), img(195, 19, 'Old+Town'), img(195, 20, 'Cove')],
+    heroImage: u('1778110858872-a9e1ee9b4e54'), gallery: [u('1789888691481-46c86916993f'), u('1796137046341-f7d84a63a165'), u('1759061002299-6aa0140f1d7c'), u('1772289935247-2de4bcacd7b4')],
     highlights: ['Hvar old town', 'Blue Cave at Biševo', 'Dubrovnik city walls', 'Private cove swimming stops'],
     itinerary: [
       { day: 1, title: 'Board in Split', description: 'Board the sailboat and settle in before departing for the islands.' },
@@ -78,7 +76,7 @@ export const TRIPS: Trip[] = [
     durationDays: 7, pricePerPerson: 2400, difficulty: 'Easy',
     tagline: 'Coastal cliffs, rainforest, and the Twelve Apostles.',
     description: 'Drive one of the world\'s great coastal roads from Melbourne to Adelaide, with stops in temperate rainforest, koala sanctuaries, and the limestone stacks of Port Campbell.',
-    heroImage: img(15, 21, 'Great+Ocean+Road'), gallery: [img(15, 22, 'Twelve+Apostles'), img(15, 23, 'Rainforest'), img(15, 24, 'Koala'), img(15, 25, 'Coastline')],
+    heroImage: u('1683009427590-dd987135e66c'), gallery: [u('1778701984830-4d52e2b43a04'), u('1630324111397-0463bbd27145'), u('1785754117676-6dea4757a2e5'), u('1771148885277-689937e0c30f')],
     highlights: ['Twelve Apostles at sunrise', 'Great Otway rainforest walk', 'Koala spotting at Kennett River', 'Loch Ard Gorge'],
     itinerary: [
       { day: 1, title: 'Depart Melbourne', description: 'Drive the coast road toward Lorne, stopping at surf beaches along the way.' },
